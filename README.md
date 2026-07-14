@@ -1,5 +1,7 @@
 # tokens_example
 
+🌐 **[English](README.md)** · **[한국어](README.ko.md)**
+
 A self-contained, self-hosted **AI token-usage dashboard** that you can
 clone, point at your own provider credentials, and run with a single
 `python -m core.server` command.
