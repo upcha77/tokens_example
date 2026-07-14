@@ -1,0 +1,10 @@
+web/static/data.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Real secrets — keep .env.example, ignore the real one
+.env
+.env.local

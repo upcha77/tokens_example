@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokens_example"
+version = "0.1.0"
+description = "Minimal self-hosted AI token-usage dashboard with three provider patterns."
+requires-python = ">=3.10"
+dependencies = [
+    "selenium>=4.10",
+]
+
+[tool.setuptools.packages.find]
+include = ["core*", "providers*"]

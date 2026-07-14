@@ -1,0 +1,3 @@
+# Python 3.10+ stdlib covers everything in core + providers A & B.
+# Provider C's optional Selenium scrape needs these:
+selenium>=4.10
